@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "game-studio",
+  "displayName": "Game Studio",
+  "version": "1.0.0",
+  "description": "Storyboard timeline, Markdown game design document editor, and tagged concept art organizer that works side-by-side with Antigravity AI.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open Game Studio and set up a new game project for my idea",
+    "Generate concept art for my protagonist and add it to the Game Studio gallery",
+    "Draft a 4-frame opening storyboard sequence and generate artwork for each shot"
+  ],
+  "author": {
+    "name": "yusufameri",
+    "url": "https://github.com/yusufameri"
+  },
+  "homepage": "https://github.com/yusufameri/game-studio-plugin",
+  "repository": "https://github.com/yusufameri/game-studio-plugin",
+  "license": "MIT",
+  "keywords": [
+    "game-dev",
+    "game-design",
+    "storyboard",
+    "gdd",
+    "concept-art",
+    "mcp-app"
+  ]
+}
